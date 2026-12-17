@@ -1,0 +1,547 @@
+@charset "utf-8";
+
+
+.clsr-page { font-size:14px; }
+
+/* 상단 히어로 : 좌측 설명 + 우측 폼 */
+.clsr-hero {
+  max-width:1200px;
+  margin:0 auto 40px;
+  display:flex;
+  justify-content:space-between;
+  gap:80px;
+}
+
+.clsr-page h2 {
+  font-size:45px;
+  margin:0 0 30px;
+}
+
+/* 왼쪽 타이틀 영역 */
+.clsr-page .title_wrap {
+  flex:0 0 45%;
+  text-align:left;
+  margin-bottom:0;
+}
+
+
+.clsr-page .title_wrap p {
+  font-size:18px;
+  color:#777;
+  line-height:1.8;
+  word-break:keep-all;
+}
+
+/* 오른쪽 필터 박스 래퍼 */
+.clsr-hero .clsr-filter-wrap {
+  flex:0 0 40%;
+  width:100%;
+  max-width:none;
+  margin:0;
+}
+
+/* 결과 영역은 이전처럼 가운데 정렬 */
+.clsr-result-wrap {
+  display:none;
+  width:94%;
+  max-width:1200px;
+  margin:0 auto;
+}
+
+/* 반응형 – 모바일에서는 위/아래로 쌓기 */
+@media (max-width:1024px){
+  .clsr-hero {
+    flex-direction:column;
+    align-items:stretch;
+    gap:32px;
+  }
+  
+  .clsr-page h2 {
+	  text-align:center;
+	}
+
+  .clsr-page .title_wrap {
+    text-align:center;
+  }
+  .clsr-hero .clsr-filter-wrap {
+    flex:none;
+  }
+}
+
+@media (max-width:768px){
+  .clsr-page { padding:40px 0; }
+  .clsr-page .title_wrap p { font-size:15px; }
+}
+
+
+
+/* ========== 필터 영역 ========== */
+
+.clsr-filter-form {}
+
+.clsr-filter-grid {
+  display:flex;
+  flex-direction:column;
+  gap:10px;
+}
+
+/* 박스 자체 */
+.clsr-filter-item {
+  background:#ffffff;
+  border-radius:3px;
+  box-shadow:0 4px 8px rgba(0,0,0,0.06);
+  padding:12px 18px;
+  min-height:56px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+}
+
+/* 왼쪽 라벨 */
+.clsr-filter-label {
+  font-weight:700;
+  font-size:15px;
+  color:#333;
+  margin-right:10px;
+  white-space:nowrap;
+}
+
+/* 오른쪽 선택값(셀렉트/인풋) */
+.clsr-select,
+.clsr-input {
+  border:none;
+  background:transparent;
+  width:100%;
+  font-size:15px;
+  color:#777;
+  text-align:left;
+  padding:4px 0;
+}
+
+.clsr-select:focus,
+.clsr-input:focus {
+  outline:none;
+  color:#333;
+}
+
+/* placeholder 색 */
+.clsr-select::placeholder,
+.clsr-input::placeholder {
+  color:#bbb;
+}
+
+.clsr-filter-submit {
+  margin-top:18px;
+}
+
+/* 공통 버튼 스타일 그대로 사용 */
+.clsr-btn-primary {
+  display:block;
+  width:100%;
+  max-width:600px;
+  margin:0 auto;
+  background:#0052b8;
+  color:#fff;
+  border:none;
+  border-radius:0;
+  font-size:18px;
+  font-weight:700;
+  padding:14px 10px;
+  cursor:pointer;
+}
+
+.clsr-btn-primary:hover { opacity:0.9; }
+
+@media (max-width: 768px) {
+	.clsr-filter-grid {
+	  grid-template-columns: repeat(1, minmax(0, 1fr));
+	}
+}
+
+/* ========== 결과 / 신청 영역 ========== */
+.clsr-result-wrap {
+  margin-top: 30px;
+}
+
+.clsr-result-inner {
+}
+
+/* 안내 문구 박스 */
+.clsr-guide {
+  margin: 24px 0 18px;
+  padding: 12px 18px 12px 44px;
+  background: #ffffff;
+  border-radius: 4px;
+  border-left: 4px solid #0057b8;   /* 포인트 컬러 라인 */
+  box-shadow: 0 4px 10px rgba(0,0,0,0.04);
+  position: relative;
+  font-size: 14px;
+  line-height: 1.7;
+  color: #333;
+}
+
+/* 왼쪽 아이콘 (xi 아이콘 사용) */
+.clsr-guide::before {
+  content: "\e9a9";                 /* xi-info-circle 같은 느낌 아이콘 코드 */
+  font-family: "xeicon";
+  position: absolute;
+  left: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  font-size: 18px;
+  color: #0057b8;
+}
+
+/* 첫 줄은 굵게 */
+.clsr-guide strong {
+  display: block;
+  font-weight: 700;
+  margin-bottom: 2px;
+}
+
+/* 두 번째 줄은 살짝 옅게 */
+.clsr-guide span {
+  display: block;
+  color: #666;
+}
+
+
+.clsr-result-text {
+  margin-bottom: 20px;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* 강사 그리드 */
+.clsr-teacher-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+@media (max-width: 1024px) {
+  .clsr-teacher-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 768px) {
+  .clsr-teacher-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+
+.clsr-teacher-card {
+  text-align: center;
+}
+
+.clsr-teacher-photo-wrap {
+	position: relative;
+	width: 100%;
+	aspect-ratio: 298 / 348;
+	background: #eaeaea;
+	overflow: hidden;
+}
+
+.clsr-teacher-photo,
+.clsr-teacher-photo--placeholder {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* 프로필 오버레이 (두 줄까지만 강제 노출) */
+.clsr-teacher-profile-overlay {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    padding: 6px 8px;
+    background: rgba(0, 0, 0, 0.75);
+    color: #fff;
+    font-size: 14px;
+    line-height: 1.5;
+    box-sizing: border-box;
+
+    /* 핵심: 영역 높이를 "두 줄" 정도로 딱 자르고 넘치는 건 숨김 */
+    max-height: 3.2rem;        /* line-height 1.4 × 2줄 ≒ 2.8em */
+    overflow: hidden;
+	display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;   /* 2줄 */
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+/* p 기본 여백 제거 */
+/*
+.clsr-teacher-profile-overlay p {
+    margin: 0;
+    padding: 0;
+    display: block;
+    text-overflow: ellipsis;
+}
+*/
+.clsr-teacher-profile-overlay .clsr-teacher-profile-text {
+  margin: 0;
+  font-size: 14px;      /* 필요시 조정 */
+  line-height: 1.5;
+  white-space: pre-line;  /* \n → 줄바꿈으로 표현 */
+  
+	letter-spacing:-0.1em;
+  /* 2줄만 보이게 자르기 (웹킷 기반 브라우저) */
+  display: -webkit-box;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+  overflow: hidden;
+}
+
+
+.clsr-teacher-body {
+  margin-top: 8px;
+}
+
+.clsr-teacher-name {
+  font-weight: 700;
+  margin-bottom: 2px;
+  font-size:18px;
+}
+
+.clsr-teacher-subject {
+  font-size: 14px;
+  color: #777;
+}
+
+/* 강사 선택 */
+.clsr-teacher-select {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin: 8px 0 4px;
+  font-size: 14px;
+}
+
+.clsr-teacher-select input[type="radio"] {
+  width: 16px;
+  height: 16px;
+}
+
+/* 예약자 정보 */
+.clsr-reserve-form {
+  margin-top: 10px;
+}
+
+.clsr-form-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 20px;
+  margin-bottom: 10px;
+}
+
+@media (max-width: 680px) {
+	.clsr-teacher-profile-overlay { font-size:11px; max-height: 3rem; }
+	
+	.clsr-teacher-profile-overlay .clsr-teacher-profile-text {
+	  font-size: 12px;  
+	}
+}
+
+@media (max-width: 600px) {
+  .clsr-form-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+.clsr-form-item {
+  background: #ffffff;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.06);
+  padding: 10px 12px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.clsr-form-item--full {
+  margin-top: 10px;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* FULL 항목에서 셀렉트 100% 확실히 */
+.clsr-form-item--full .clsr-select{
+  width:100%;
+  box-sizing:border-box;
+  padding:10px 0; /* 터치영역 확보(원하면 조절) */
+}
+
+/* 신청폼 그리드에서 2칸 전체 차지(라벨 좌, 셀렉트 우) */
+.clsr-form-item--span2{
+  grid-column: 1 / -1;
+  margin-bottom:10px;
+}
+
+
+.clsr-form-label {
+  font-weight: 700;
+  font-size: 15px;
+  color: #333;
+  margin-right: 10px;
+  white-space: nowrap;
+}
+
+.clsr-textarea {
+  width: 100%;
+  min-height: 100px;
+  border: none;
+  resize: vertical;
+  font-size: 13px;
+  padding: 6px 0 0;
+  font-size:15px;
+}
+
+.clsr-textarea:focus {
+  outline: none;
+}
+
+/* 개인정보 동의 & 신청 버튼 */
+.clsr-privacy {
+  margin: 14px 0 10px;
+  font-size: 13px;
+}
+
+.clsr-submit-wrap {
+  margin-top: 8px;
+}
+
+/* =========================
+   팀당 강습 요금 표 (title_wrap 내부)
+========================= */
+.clsr-page .clsr-fee-box{
+  margin: 10px 0 18px;
+  border-radius: 6px;
+  overflow: hidden;
+}
+
+.clsr-page .clsr-fee-title{
+  text-align: center;
+  font-weight: 800;
+  font-size: 22px;
+  padding: 12px 10px;
+  color: #ff4a2a;
+  letter-spacing: -0.3px;
+}
+
+.clsr-page .clsr-fee-table{
+  background: #fff;
+}
+
+.clsr-page .clsr-fee-row{
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr 1fr; /* ✅ 4칸으로 변경 */
+  align-items: center;
+  text-align: center;
+}
+
+.clsr-page .clsr-fee-row + .clsr-fee-row{
+  border-top: 1px solid #e9e9e9;
+}
+
+.clsr-page .clsr-fee-cell{
+  padding: 12px 10px;
+  font-size: 15px;
+  color: #222;
+}
+
+.clsr-page .clsr-fee-cell + .clsr-fee-cell{
+  border-left: 1px solid #e9e9e9;
+}
+
+.clsr-page .clsr-fee-head .clsr-fee-cell{
+  font-weight: 800;
+  background: #f5f5f5;
+  color: #444;
+}
+
+.clsr-page .clsr-fee-price{
+  font-weight: 900;
+  color: #e0281a;
+}
+
+/* 모바일에서 글씨만 살짝 줄이기 */
+@media (max-width: 768px){
+  .clsr-page .clsr-fee-title{ font-size: 18px; }
+  .clsr-page .clsr-fee-cell{ font-size: 14px; padding: 10px 8px; }
+}
+
+
+/* =========================
+   레벨 안내 섹션 (강사 리스트 동일)
+========================= */
+
+.clsr-level-group{
+  margin-bottom: 46px;
+}
+
+.clsr-level-head{
+  margin-bottom: 18px;
+  padding: 16px 18px;
+  background:#f9f9f9;
+  border-left: 6px solid #ef4423;
+}
+
+.clsr-level-title{
+  font-size: 22px;
+  font-weight: 900;
+  margin: 0 0 6px;
+  color:#111;
+  letter-spacing:-0.02em;
+}
+
+.clsr-level-desc{
+  font-size: 15px;
+  color:#555;
+  margin: 0 0 6px;
+  line-height:1.6;
+}
+
+.clsr-level-price{
+  font-size: 15px;
+  color:#333;
+  margin:0;
+}
+
+.clsr-level-price strong{
+  font-weight:900;
+  color:#ef4423;
+}
+
+/* LEVEL1 톤 다운 */
+.clsr-level-group:nth-of-type(2) .clsr-level-head{
+  border-left-color:#2b5cff;
+}
+
+
+/* ===== 예약 결과 : LEVEL 배지 ===== */
+.clsr-level-badge{
+  position:absolute;
+  top:10px;
+  left:10px;
+  padding:6px 12px;
+  border-radius:999px;
+  font-size:12px;
+  font-weight:900;
+  letter-spacing:0.08em;
+  color:#fff;
+  z-index:2;
+  box-shadow:0 6px 16px rgba(0,0,0,.25);
+}
+
+.clsr-level-badge.level-1{
+  background: linear-gradient(135deg,#2b5cff,#4f7dff);
+}
+
+.clsr-level-badge.level-2{
+  background: linear-gradient(135deg,#ef4423,#ff6a4d);
+}

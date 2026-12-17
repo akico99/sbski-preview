@@ -1,0 +1,460 @@
+@charset "utf-8";
+
+/* 섹션 공통 */
+.section{position:relative}
+.section-pad{padding:96px 0}
+.section-alt{padding:96px 0;background:#f6f7fb}
+.inner{max-width:1200px;margin:0 auto;padding:0 16px}
+.sec-title{text-align:center;font-size:clamp(22px,3.8vw,36px);margin:0 0 28px;font-weight:800}
+
+/* 메인 비주얼 */
+/* 섹션 전체 배경 */
+/* 섹션 전체 배경 */
+/* 배경 */
+#mainInfo.ski-section {width:100%;background:#f3f8ff;background-image:url("../img/main/bg.jpg");background-position:center top;}
+
+/* 컨테이너 */
+#mainInfo .ski-inner {max-width:1200px;margin:0 auto;padding:280px 16px 120px;box-sizing:border-box;}
+
+/* 히어로 영역 */
+#mainInfo .ski-hero {text-align:center;margin-bottom:200px;}
+#mainInfo .ski-hero-sub {font-size:60px;font-weight:800;line-height:1.2;}
+#mainInfo .ski-hero-title {font-size:60px;font-weight:800;line-height:1.2;margin-bottom:50px;}
+#mainInfo .ski-hero-title span {color:#4080ea;}
+#mainInfo .ski-hero-desc {font-size:22px;color:#555;line-height:1.6;margin-bottom:50px; word-break:keep-all; }
+
+#mainInfo .ski-hero-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px; /* 텍스트와 아이콘 간격 */
+  padding: 14px 0;
+  max-width:500px;width:100%;border-radius:8px;
+  background: #1c74a2;
+  color: #fff;
+  font-size: 24px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: 0.25s ease;
+}
+
+#mainInfo .ski-hero-btn i {
+  font-size: 28px;
+  transition: 0.3s ease;
+}
+
+#mainInfo .ski-hero-btn:hover {
+  background:#4080ea;
+  box-shadow:0 12px 24px rgba(43,110,242,0.3);
+  transform:translateY(-1px);
+}
+
+#mainInfo .ski-hero-btn:hover i {
+  transform: translateX(6px); /* hover 시 아이콘 오른쪽으로 이동 */
+}
+
+/* 메리트 영역 */
+#mainInfo .ski-benefit {text-align:center;}
+#mainInfo .ski-benefit-title {font-size:52px;font-weight:700;margin-bottom:8px; word-break:keep-all; }
+#mainInfo .ski-benefit-title span {color:#1a74a5;}
+#mainInfo .ski-benefit-sub {font-size:21px;color:#333;margin-bottom:100px; word-break:keep-all;  }
+
+/* 카드 */
+#mainInfo .ski-card-wrap {display:flex;flex-wrap:wrap;justify-content:center;gap:30px;}
+
+#mainInfo .ski-card {
+  flex:0 1 calc(33.333% - 16px);
+  max-width:360px;
+  background:#fff;
+  border-radius:18px;
+  padding:28px 24px 132px 24px;
+  box-shadow:0 12px 30px rgba(166,176,186,0.8)
+  box-sizing:border-box;
+  text-align:left;
+  position:relative;                 /* 아이콘 absolute 기준 */
+}
+
+/* 아이콘 – 카드 우측 하단 고정 */
+#mainInfo .ski-card-icon {
+  width:80px;
+  height:80px;
+  position:absolute;
+  right:24px;
+  bottom:24px;
+  margin-bottom:0;
+}
+
+#mainInfo .ski-card-icon img {
+  width:100%;
+  height:100%;
+  object-fit:contain;
+  display:block;
+}
+
+#mainInfo .ski-card-title {font-size:32px;font-weight:700;line-height:1.2;margin-bottom:20px;color:#1a74a5;}
+#mainInfo .ski-card-desc {font-size:16px;line-height:1.5;color:#666;}
+
+/* ----------------------
+   반응형
+---------------------- */
+@media (max-width:1024px){
+  #mainInfo .ski-inner {padding:200px 20px 80px;}
+  #mainInfo .ski-hero-title {font-size:48px;}
+  #mainInfo .ski-card {flex:0 1 calc(50% - 16px);}
+}
+
+@media (max-width:768px){
+  #mainInfo .ski-inner {padding:180px 16px 60px;}
+  #mainInfo .ski-hero { margin-bottom:100px; }
+  #mainInfo .ski-hero-sub {font-size:28px;}
+  #mainInfo .ski-hero-title {font-size:28px; margin-bottom:30px; }
+  #mainInfo .ski-hero-desc {font-size:18px; }
+  #mainInfo .ski-hero-btn {width:100%;max-width:320px; font-size:18px; }
+  #mainInfo .ski-benefit-title {font-size:33px;}
+  #mainInfo .ski-benefit-sub {font-size:18px; margin-bottom:50px; }
+  #mainInfo .ski-card {flex:0 1 100%;max-width:100%; padding-bottom:30px;}
+  #mainInfo .ski-card-title {font-size:25px; line-height:1.5; margin-bottom:10px;}
+  #mainInfo .ski-card-icon {
+	width:50px;
+	height:50px;
+	right:30px;
+	top:30px;
+	bottom:auto;
+  }
+}
+
+
+
+/* 제휴 스키샵 */
+.partner-ski {
+    max-width: 1140px;
+    margin: 0 auto;
+    padding: 120px 16px 0;
+    box-sizing: border-box;
+}
+
+.partner-title {
+    margin-bottom: 64px;
+    text-align: center;
+    font-size: 44px;
+    font-weight: 700;
+}
+
+.partner-list {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr);
+    gap: 28px;
+}
+
+.partner-card {
+    overflow: hidden;
+    background: #e8f3ff;
+}
+
+.partner-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.partner-info {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+        "heading actions"
+        "description description";
+    gap: 14px 24px;
+    align-items: center;
+    padding: 22px 24px 24px;
+}
+
+.partner-heading {
+    grid-area: heading;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 6px 14px;
+}
+
+.partner-name,
+.partner-phone {
+    color: #0a2452;
+    font-size: clamp(27px, 3vw, 38px);
+    line-height: 1.2;
+}
+
+.partner-name {
+    display: flex;
+    align-items: center;
+    gap: 0.35em;
+    font-weight: 800;
+    word-break: keep-all;
+}
+
+.partner-name::before {
+    flex: 0 0 0.75em;
+    height: 0.7em;
+    margin-left: 0.18em;
+    background: linear-gradient(to right, #259de7 0 42%, transparent 42% 57%, #0756d8 57%);
+    content: "";
+    transform: skewX(-28deg);
+}
+
+.partner-phone {
+    padding-left: 14px;
+    border-left: 1px solid #385473;
+    font-weight: 700;
+    white-space: nowrap;
+}
+
+.partner-desc {
+    grid-area: description;
+    justify-self: center;
+    max-width: 100%;
+    margin: 0;
+    color: #34445c;
+    font-size: clamp(19px, 2.2vw, 28px);
+    font-style: italic;
+    font-weight: 800;
+    line-height: 1.5;
+    text-align: center;
+    word-break: keep-all;
+}
+
+.partner-desc strong {
+    color: #0756d8;
+    font-weight: inherit;
+}
+
+.partner-desc::after {
+    display: block;
+    width: min(55%, 320px);
+    height: 3px;
+    margin: 2px 0 0 auto;
+    background: linear-gradient(to right, #9bc7ff, #0756d8 70%, #0756d8);
+    clip-path: polygon(0 65%, 18% 22%, 100% 0, 90% 100%, 26% 88%);
+    content: "";
+}
+
+.partner-actions {
+    grid-area: actions;
+}
+
+.partner-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    min-height: 44px;
+    padding: 8px 18px;
+    border: 1px solid #092d59;
+    border-radius: 8px;
+    box-sizing: border-box;
+    font-size: 14px;
+    font-weight: 700;
+    line-height: 1.25;
+    text-align: center;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background-color 0.18s ease, color 0.18s ease;
+}
+
+.partner-btn i {
+    flex: none;
+    font-size: 1.15em;
+}
+
+.partner-btn-call {
+    display: none;
+    background: #092d59;
+    color: #fff;
+}
+
+.partner-btn-call:hover {
+    background: #174b84;
+    color: #fff;
+}
+
+.partner-btn-site {
+    background: #fff;
+    color: #092d59;
+}
+
+.partner-btn-arrow {
+    display: none;
+}
+
+.partner-btn-site:hover {
+    background: #d7e9fc;
+    color: #092d59;
+}
+
+.partner-btn:focus-visible,
+.partner-phone:focus-visible {
+    outline: 2px solid #0e63be;
+    outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .partner-btn {
+        transition: none;
+    }
+}
+
+@media (max-width: 1024px) {
+    .partner-ski {
+        padding-top: 80px;
+    }
+
+    .partner-title {
+        margin-bottom: 36px;
+        font-size: 32px;
+    }
+}
+
+@media (max-width: 768px) {
+    .partner-ski {
+        padding-right: 12px;
+        padding-left: 12px;
+    }
+
+    .partner-list {
+        gap: 18px;
+    }
+
+    .partner-card {
+        border-radius: 12px;
+    }
+
+    .partner-info {
+        grid-template-columns: minmax(0, 1fr);
+        grid-template-areas:
+            "heading"
+            "actions"
+            "description";
+        gap: 12px;
+        padding: 14px 14px 16px;
+    }
+
+    .partner-name {
+        font-size: 24px;
+    }
+
+    .partner-phone {
+        display: none;
+    }
+
+    .partner-desc {
+        font-size: clamp(16px, 4.2vw, 20px);
+    }
+
+    .partner-desc::after {
+        width: min(var(--partner-bar-width, 55%), 320px);
+        margin-right: var(--partner-bar-inset, auto);
+    }
+
+    .partner-actions {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr);
+        gap: 8px;
+    }
+
+    .partner-btn {
+        padding: 8px 6px;
+    }
+
+    .partner-btn-call {
+        display: flex;
+    }
+}
+
+/* FAQ */
+#faq.faq-section{
+  background:#fff; /* 연한 베이지 */
+  padding:120px 0 90px;
+  color:#222;
+}
+#faq .inner{ max-width:1200px; margin:0 auto; padding:0 24px; }
+
+#faq .faq-info { line-height:1.5; font-size:clamp(14px, 4.2vw, 20px); margin-bottom:30px; word-break:keep-all;}
+#faq .faq-info.info-mt { margin-top:30px; margin-bottom:0; }
+
+#faq .faq-title-wrap { margin-bottom:80px; text-align:center; }
+#faq .faq-title{
+  font-size:44px; font-weight:900; letter-spacing:-.02em;
+  margin:0 0 10px; color:#1e1e1e;
+}
+
+/* 리스트 */
+#faq .faq-list{ list-style:none; margin:0; padding:0; }
+#faq .faq-item{ border-top:1px solid rgba(0,0,0,.08); }
+#faq .faq-item:last-child{ border-bottom:1px solid rgba(0,0,0,.08); }
+
+/* 질문 버튼 */
+#faq .faq-q{
+  position:relative; width:100%;
+  text-align:left; background:#fff; border:0;
+  font-size:18px; line-height:1.6; font-weight:700; color:#2a2a2a;
+  padding:18px 56px 18px 16px; cursor:pointer;
+}
+#faq .faq-q:hover{ background:rgba(64,128,234,.5); }
+
+/* 플러스 버튼 박스 */
+#faq .faq-q .ico{
+  position:absolute; right:8px; top:50%; transform:translateY(-50%);
+  width:34px; height:34px; border:1px solid rgba(0,0,0,.18);
+  border-radius:4px; background:#fff; display:inline-flex; align-items:center; justify-content:center;
+}
+#faq .faq-q .ico i{ font-size:16px; }
+
+/* 답변 */
+/* 답변: jQuery가 애니메이션 제어하므로 hidden은 쓰지 않음 */
+#faq .faq-a{
+  display:block;
+  overflow:hidden;            /* 애니메이션 중 넘침 숨김 */
+  padding:30px 15px;     /* 기본 패딩 */
+  background:#fff;
+  opacity:1;                  /* 열린 상태 기준 값 */
+}
+#faq .faq-a p{ margin:0; font-size:16px; line-height:1.8; color:#444; }
+
+
+
+
+
+/* 강습신청 전체 배경 영역 */
+.lesson-apply-hero {
+  position: relative;
+  background: #f3faff;   /* 전체 배경색 */
+  overflow: hidden;
+  padding: 120px 0;       /* 위/아래 여백 */
+}
+
+/* 가운데 폼 & 텍스트를 위한 가운데 박스 */
+.lesson-apply-inner {
+  position: relative;
+  z-index: 1;            /* 배경 이미지보다 위에 오도록 */
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+
+/* 가운데 폼이 너무 좌우에 붙지 않도록 여백 */
+.lesson-apply-inner {
+  padding: 0;   /* 좌우 여백: 이미지가 차지하는 만큼 (조정 가능) */
+}
+
+
+/* 반응형: 태블릿 이하에서는 한쪽/둘 다 숨기기 */
+@media (max-width: 1024px) {
+  .lesson-apply-inner {
+    padding: 0 15px;
+  }
+  
+}
+
+@media (max-width: 768px) {
+  .lesson-apply-hero {
+    padding: 40px 0;
+  }
+}

@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="robots" content="noindex, nofollow">
+<meta http-equiv="imagetoolbar" content="no">
+<meta http-equiv="X-UA-Compatible" content="IE=edge">
+<meta name="viewport" id="meta_viewport" content="width=device-width,initial-scale=1.0,minimum-scale=0,maximum-scale=10">
+<meta name="HandheldFriendly" content="true">
+<meta name="format-detection" content="telephone=no">
+<meta name='description' content='무주리조트 무주스키장에서 운영하는 대표 강습 업체로 고객이 직접 강사의 프로필 및 평점, 후기를 보고 강사를 매칭하는 플렛폼입니다.'>
+<meta name='keywords' content='무주스키강습, 무주리조트스키강습, 무주스키장강습, 무주보도강습, 무주어린이스키강습, 무주리조트강습, 무주강습'>
+<meta property='og:type' content='website'> 
+<meta property='og:title' content='무주 스키 및 보드 강습 '>
+<meta property='og:site_name' content='무주 스키 및 보드 강습 '> 
+<meta property='og:description' content='무주리조트 무주스키장에서 운영하는 대표 강습 업체로 고객이 직접 강사의 프로필 및 평점, 후기를 보고 강사를 매칭하는 플렛폼입니다.'>
+<title>무주스키강습 무주국가대표스키 무주스카이스키 무주초이스스키</title>
+<link rel="stylesheet" href="theme/basic/css/default.css">
+<link rel="stylesheet" href="js/font-awesome/css/font-awesome.min.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/xpressengine/xeicon@2.3.3/xeicon.min.css?ver=2303229">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.css?ver=2303229">
+<link rel="stylesheet" href="plugin/wow/css/libs/animate.css">
+<link rel="stylesheet" href="theme/basic/css/main.css">
+<link type="text/css" href="https://ajax.googleapis.com/ajax/libs/jqueryui/1.9.2/themes/base/jquery-ui.css" rel="stylesheet" />
+<link type="text/css" href="plugin/jquery-ui/style.css">
+<link rel="stylesheet" href="ipro/css/teacher_reserve.css">
+<!--[if lte IE 8]>
+<script src="js/html5.js"></script>
+<![endif]-->
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "https://sbski.co.kr";
+var g5_bbs_url   = "https://sbski.co.kr/bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="js/jquery-1.12.4.min.js"></script>
+<script src="js/jquery-migrate-1.4.1.min.js"></script>
+<script src="theme/basic/js/jquery.theme.menu.js"></script>
+<script src="js/common.js"></script>
+<script src="js/wrest.js"></script>
+<script src="js/placeholders.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/swiper@11/swiper-bundle.min.js"></script>
+<script src="plugin/wow/dist/wow.min.js"></script>
+</head>
+<body>
+
+
+
+<!-- HEADER: 고정 상단 -->
+<header id="hd" class="site-header">
+  
+<!-- 팝업레이어 시작 { -->
+<div id="hd_pop">
+    <h2>팝업레이어 알림</h2>
+
+<span class="sound_only">팝업레이어 알림이 없습니다.</span></div>
+
+<script>
+$(function() {
+    $(".hd_pops_reject").click(function() {
+        var id = $(this).attr('class').split(' ');
+        var ck_name = id[1];
+        var exp_time = parseInt(id[2]);
+        $("#"+id[1]).css("display", "none");
+        set_cookie(ck_name, 1, exp_time, g5_cookie_domain);
+    });
+    $('.hd_pops_close').click(function() {
+        var idb = $(this).attr('class').split(' ');
+        $('#'+idb[1]).css('display','none');
+    });
+    $("#hd").css("z-index", 1000);
+});
+</script>
+<!-- } 팝업레이어 끝 -->
+  <div class="inner">
+    <!-- 좌측 로고 -->
+    <h1 class="logo">
+      <a href="index.html" aria-label="무주스키강습 무주국가대표스키 무주스카이스키 무주초이스스키">
+        <img src="theme/basic/img/common/t_logo.png" alt="무주스키강습 무주국가대표스키 무주스카이스키 무주초이스스키">
+      </a>
+    </h1>
+
+    <!-- PC용 메뉴 -->
+    <nav id="gnb" class="gnb pc-only" aria-label="주요 메뉴">
+      <ul>
+        <li><a href="https://sbski.co.kr/ipro/teacher_list.php">강사리스트</a></li>
+        <li><a href="#info" data-scroll>이용안내</a></li>
+        <li><a href="#shop" data-scroll>제휴스키샵</a></li>
+        <li><a href="https://sbski.co.kr/bbs/board.php?bo_table=gallery">강습갤러리</a></li>
+        <li class="gnb-reserve"><a href="#teacherReserve" data-scroll>강습예약하기</a></li>		
+      </ul>
+    </nav>
+	<!-- 우측 연락처 -->
+	<div class="call pc-only">
+	  <a href="tel:010-3600-1196" aria-label="상담전화 010-3600-1196" class="call-link">
+		<span class="call-label">상담<br>전화</span>
+		<span class="call-num">010-3600-1196</span>
+	  </a>
+	</div>
+
+
+    <!-- 모바일 메뉴 버튼 -->
+    <button id="m_navBtn" class="m-nav-btn mobile-only" aria-label="모바일 메뉴 열기">
+      <i class="xi-bars xi-3x"></i>
+    </button>
+  </div>
+
+  <!-- ✅ 오버레이 (메뉴 뒤에 고정 배치) -->
+  <div class="m-gnb-overlay"></div>
+
+  <!-- 모바일 사이드 메뉴 -->
+  <nav id="mGnb" class="m-gnb">
+    <div class="m-gnb-header">
+      <button type="button" class="m-gnb-close" aria-label="메뉴 닫기">
+        <i class="xi-close xi-3x"></i>
+      </button>
+    </div>
+    <div class="m-gnb-inner">
+      <ul>
+        <li><a href="https://sbski.co.kr/ipro/teacher_list.php">강사소개</a></li>
+        <li><a href="#info" data-scroll>이용안내</a></li>
+        <li><a href="#shop" data-scroll>제휴스키샵</a></li>
+		<li><a href="https://sbski.co.kr/bbs/board.php?bo_table=gallery">강습갤러리</a></li>
+        <li class="m-gnb-reserve"><a href="#teacherReserve" data-scroll>강습예약하기</a></li>		
+      </ul>
+    </div>
+  </nav>
+</header>
+
+
+
+
+
+<hr>
+
+<!-- 콘텐츠 시작 { -->
+<div id="wrapper">
+
+<!-- 무주 스키/보드 강습 섹션 -->
+<!-- 무주 스키/보드 강습 섹션 -->
+<section id="mainInfo" class="ski-section">
+  <div class="ski-inner">
+
+    <!-- 상단 타이틀 영역 -->
+    <div class="ski-hero wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.1s">
+      <p class="ski-hero-sub">이제 직접 보고 선택하세요</p>
+      <h2 class="ski-hero-title">
+        SB아카데미 <span>스키/보드강습</span>
+      </h2>
+      <p class="ski-hero-desc">
+        SB아카데미는 국가대표·스카이·초이스,<br class="mobile-only">단 <strong>3업체의 전담 소속 강사 </strong>들로만 구성된<br class="mobile-only">전문 레슨팀입니다<br>
+각 업체의 엄격한  <strong>기준을 통과한 강사 </strong>들만 참여하기에
+레슨의 질, 안전성, 그리고  <strong>일관된 교육 시스템 </strong>을 자신 있게 약속드립니다.
+      </p>
+      <a href="#teacherReserve" class="ski-hero-btn" data-scroll>나에게 맞는 강사찾기 <i class="xi-long-arrow-right"></i></a>
+    </div>
+
+    <!-- 하단 카드 영역 -->
+    <div class="ski-benefit wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s" id="info">
+      <h3 class="ski-benefit-title">
+        <span>무주 SB아카데미,</span> 무엇이 다를까요?
+      </h3>
+      <p class="ski-benefit-sub">
+        우리는 년 1,000건이상의 강습에참여하며 고객이 원하는 것을 잘 알고 있습니다.
+      </p>
+
+      <div class="ski-card-wrap">
+        <!-- 카드 1 -->
+        <div class="ski-card wow fadeInUp" data-wow-duration="0.9s" data-wow-delay="0.2s">
+          <div class="ski-card-icon">
+            <img src="theme/basic/img/main/icon1.png" alt="강사 찾기 아이콘">
+          </div>
+          <h4 class="ski-card-title">원하는 강사를<br>직접 찾을 수 있어요</h4>
+          <p class="ski-card-desc">
+            원하는 날짜에 원하는 수준의 강사를 손쉽게<br>
+            찾고 배울 수 있어요.
+          </p>
+        </div>
+
+        <!-- 카드 2 -->
+        <div class="ski-card wow fadeInUp" data-wow-duration="0.9s" data-wow-delay="0.35s">
+          <div class="ski-card-icon">
+            <img src="theme/basic/img/main/icon2.png" alt="스케줄 아이콘">
+          </div>
+          <h4 class="ski-card-title">한눈에 확인하는<br>강사스케줄</h4>
+          <p class="ski-card-desc">
+            내가 원하는 강사의 스케줄을 내가 확인 후<br>
+            강습을 손쉽게 신청할 수 있어요.
+          </p>
+        </div>
+
+        <!-- 카드 3 -->
+        <div class="ski-card wow fadeInUp" data-wow-duration="0.9s" data-wow-delay="0.5s">
+          <div class="ski-card-icon">
+            <img src="theme/basic/img/main/icon3.png" alt="자격 아이콘">
+          </div>
+          <h4 class="ski-card-title">믿을 수 있는 강사<br>전원 레벨1이상</h4>
+          <p class="ski-card-desc">
+            레벨1 이상 전문교육자격을 보유한 강사진<br>
+            단 한번의 교육으로 끝내드립니다.
+          </p>
+        </div>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<!-- 제휴 스키샵 영역 -->
+<section class="partner-ski" id="shop" aria-labelledby="partner-title">
+    <h2 class="partner-title wow fadeInUp" id="partner-title" data-wow-duration="0.8s">제휴스키샵</h2>
+
+    
+    <div class="partner-list">
+                    <article class="partner-card wow fadeInUp" data-wow-duration="0.8s">
+                <img class="partner-image" src="theme/basic/img/main/shop1-wide.jpg"
+                     width="2048" height="539" loading="lazy" decoding="async" alt="국가대표스키샵 매장과 스키복">
+
+                <div class="partner-info">
+                    <div class="partner-heading">
+                        <h3 class="partner-name">국가대표스키샵</h3>
+                        <a class="partner-phone" href="tel:0633226655">063-322-6655</a>
+                    </div>
+
+                    <div class="partner-actions">
+                        <a class="partner-btn partner-btn-call" href="tel:0633226655" aria-label="국가대표스키샵 전화 문의하기">
+                            <i class="xi-headset" aria-hidden="true"></i>
+                            문의하기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                        <a class="partner-btn partner-btn-site" href="https://www.okmuju.com/" target="_blank" rel="noopener" aria-label="국가대표스키샵 홈페이지 바로가기">
+                            <i class="xi-home-o" aria-hidden="true"></i>
+                            홈페이지 바로가기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <p class="partner-desc">리프트 판매량 <strong>9년 연속 1위</strong>, 영수증 리뷰 <strong>평점 1위</strong>, 방문 <strong>만족도 1위</strong>!</p>
+                </div>
+            </article>
+                    <article class="partner-card wow fadeInUp" data-wow-duration="0.8s">
+                <img class="partner-image" src="theme/basic/img/main/shop2-wide.jpg"
+                     width="2048" height="539" loading="lazy" decoding="async" alt="스카이스키샵 매장과 스키복">
+
+                <div class="partner-info">
+                    <div class="partner-heading">
+                        <h3 class="partner-name">스카이스키샵</h3>
+                        <a class="partner-phone" href="tel:01084473246">010-8447-3246</a>
+                    </div>
+
+                    <div class="partner-actions">
+                        <a class="partner-btn partner-btn-call" href="tel:01084473246" aria-label="스카이스키샵 전화 문의하기">
+                            <i class="xi-headset" aria-hidden="true"></i>
+                            문의하기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                        <a class="partner-btn partner-btn-site" href="https://mujusky.co.kr/" target="_blank" rel="noopener" aria-label="스카이스키샵 홈페이지 바로가기">
+                            <i class="xi-home-o" aria-hidden="true"></i>
+                            홈페이지 바로가기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <p class="partner-desc">고객의 만족과 안전을 위해 장비는 2년, 의류는 1년주기로 교체!</p>
+                </div>
+            </article>
+                    <article class="partner-card wow fadeInUp" data-wow-duration="0.8s">
+                <img class="partner-image" src="theme/basic/img/main/shop3-wide.jpg"
+                     width="2048" height="539" loading="lazy" decoding="async" alt="초이스스키샵 매장과 스키복">
+
+                <div class="partner-info">
+                    <div class="partner-heading">
+                        <h3 class="partner-name">초이스스키샵</h3>
+                        <a class="partner-phone" href="tel:01058883421">010-5888-3421</a>
+                    </div>
+
+                    <div class="partner-actions">
+                        <a class="partner-btn partner-btn-call" href="tel:01058883421" aria-label="초이스스키샵 전화 문의하기">
+                            <i class="xi-headset" aria-hidden="true"></i>
+                            문의하기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                        <a class="partner-btn partner-btn-site" href="https://kgrc.co.kr/" target="_blank" rel="noopener" aria-label="초이스스키샵 홈페이지 바로가기">
+                            <i class="xi-home-o" aria-hidden="true"></i>
+                            홈페이지 바로가기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <p class="partner-desc"><strong>고급장비와 고급의류</strong>를 가장 <strong>가성비 좋게 렌탈</strong>할 수 있는 스키샵!</p>
+                </div>
+            </article>
+                    <article class="partner-card wow fadeInUp" data-wow-duration="0.8s">
+                <img class="partner-image" src="theme/basic/img/main/shop4-wide.jpg"
+                     width="2048" height="539" loading="lazy" decoding="async" alt="놀러와스키샵 매장과 스키복">
+
+                <div class="partner-info">
+                    <div class="partner-heading">
+                        <h3 class="partner-name">놀러와스키샵</h3>
+                        <a class="partner-phone" href="tel:01096163421">010-9616-3421</a>
+                    </div>
+
+                    <div class="partner-actions">
+                        <a class="partner-btn partner-btn-call" href="tel:01096163421" aria-label="놀러와스키샵 전화 문의하기">
+                            <i class="xi-headset" aria-hidden="true"></i>
+                            문의하기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                        <a class="partner-btn partner-btn-site" href="https://www.nolleowaski.com/" target="_blank" rel="noopener" aria-label="놀러와스키샵 홈페이지 바로가기">
+                            <i class="xi-home-o" aria-hidden="true"></i>
+                            홈페이지 바로가기
+                            <i class="xi-angle-right partner-btn-arrow" aria-hidden="true"></i>
+                        </a>
+                    </div>
+
+                    <p class="partner-desc"><strong>26년 새롭게 오픈</strong>하여 <strong>풀세트 구성</strong>을 저렴하게 이용할 수 있는 스키샵!</p>
+                </div>
+            </article>
+            </div>
+</section>
+
+<!-- FAQ -->
+<section id="faq" class="faq-section">
+  <div class="inner">
+	<div class="faq-title-wrap">
+	    <h2 class="faq-title">자주 묻는 질문</h2>
+		<p class="faq-info">무주아카데미 이용과 관련되어 자주하시는 문의사항입니다.</p>
+	</div>
+
+    <ul class="faq-list">
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a1">
+          스키/보드강습이 처음인데 리프트권이 필요한가요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a1" class="faq-a" aria-hidden="true" hidden>
+          <p><strong>무주덕유산리조트에서는 리프트권이 없어도 입장이 가능하여 강습이 가능합니다</strong><br>
+		  단, 걸어서 슬로프를 올라가셔야 하기 때문에 위험합니다<br>
+초급강습이더라도 리프트탑승강습이 진행되니 리프트권을 구매하시는 것을 추천드립니다</p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a2">
+          스키/보드강습시 준비물이 있나요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a2" class="faq-a" aria-hidden="true" hidden>
+           <p>아이들의 안전을 위해서는 반드시 착용하시는 것이 좋습니다<br>
+강습당일 렌탈샵에 한시간정도 미리 방문하셔서 장비/의류를 준비하시면 됩니다<br>
+강습시간후에도 리프트권 잔여시간동안 충분히 사용하신 후 안내된 렌탈샵에 반납을 하시면 됩니다<br>
+동반자 또는 추가로 장비렌탈이 필요한 경우 렌탈샵에서 말씀해주시기 바랍니다
+		   </p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a3">
+         스키/보드강사님을 만나는 장소는 어디인가요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a3" class="faq-a" aria-hidden="true" hidden>
+          <p><strong>설천하우스 매표소앞</strong><br>
+		  고객과 강사님의 혼선을 최소화하기위해 스키샵에서 지정한 장소에서 만나시면 됩니다
+		  
+		  </p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a4">
+          한번 강습으로 어디까지 배울 수 있나요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a4" class="faq-a" aria-hidden="true" hidden>
+         <p>스키의 경우 초심자면 스스로 속도를 조졸하면서 내려올수 있는 정도입니다<br>
+방향전환까지 하는 초급단계까지 배우실 수 있습니다<br>
+보드의 경우에도 입문반이시면 초급단계까지 배우실 수 있습니다<br>
+보편적으로 해당 단계별로 한단계에서 두단계 배우실 수 있습니다.
+		 </p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a5">
+          부모와 아이가 같이 강습진행이 가능한가요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a5" class="faq-a" aria-hidden="true" hidden>
+          <p>가능합니다<br>
+다만, 추천을 드리지는 않습니다<br>
+강습의 안전과 효율성을 위해 아이들 위주의 강습이 진행되기 때문입니다</p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a5">
+          강습은 몇살부터 가능한가요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a5" class="faq-a" aria-hidden="true" hidden>
+          <p>스키강습의 경우 6세부터 가능하나 강사의 의견을 조율한 결과 7세부터 배우는 것이 좋습니다<br>
+보드강습의 경우 7세부터 가능하나 강사의 의견을 조율한 결과 9세부터 배우는 것이 좋습니다</p>
+        </div>
+      </li>
+
+      <li class="faq-item">
+        <button class="faq-q" aria-expanded="false" aria-controls="faq-a6">
+          강습인원에 따라 강습비가 다른가요?
+          <span class="ico"><i class="xi-plus"></i></span>
+        </button>
+        <div id="faq-a6" class="faq-a" aria-hidden="true" hidden>
+          <p>아닙니다<br>
+강습비용은 강사 1명당 금액이 책정됩니다<br>
+스키와 스노우보드 강습은 혼용되지 않으며 다른 고객과 혼용하여 진행도 불가합니다<br>
+강습비용은 1:1부터 1:5까지 주중/주말 17만원입니다.<br>
+다만 1:4, 1:5 강습은 교육효율성 및 안전성이 떨어질수 있습니다</p>
+        </div>
+      </li>
+
+    </ul>
+  </div>
+</section>
+
+
+<section class="lesson-apply-hero">
+  <div class="lesson-apply-inner">
+    
+<script type="text/javascript" src="https://ajax.googleapis.com/ajax/libs/jqueryui/1.9.2/jquery-ui.min.js"></script>
+<script>
+jQuery(function($){
+    $.datepicker.regional["ko"] = {
+        closeText: "닫기",
+        prevText: "이전달",
+        nextText: "다음달",
+        currentText: "오늘",
+        monthNames: ["1월(JAN)","2월(FEB)","3월(MAR)","4월(APR)","5월(MAY)","6월(JUN)", "7월(JUL)","8월(AUG)","9월(SEP)","10월(OCT)","11월(NOV)","12월(DEC)"],
+        monthNamesShort: ["1월","2월","3월","4월","5월","6월", "7월","8월","9월","10월","11월","12월"],
+        dayNames: ["일","월","화","수","목","금","토"],
+        dayNamesShort: ["일","월","화","수","목","금","토"],
+        dayNamesMin: ["일","월","화","수","목","금","토"],
+        weekHeader: "Wk",
+        dateFormat: "yymmdd",
+        firstDay: 0,
+        isRTL: false,
+        showMonthAfterYear: true,
+        yearSuffix: ""
+    };
+	$.datepicker.setDefaults($.datepicker.regional["ko"]);
+});
+</script>
+<section id="teacherReserve" class="clsr-page">
+	<h2>강습신청</h2>
+  <!-- 상단 히어로 : 좌측 설명 + 우측 검색폼 -->
+  <div class="clsr-hero">
+    <div class="title_wrap">      
+      <p>
+        조건을 선택하신 후 검색하시면 원하시는 <br class="mobile-only">강사가 추천됩니다.<br>
+        강습신청 후 문자로 발송되는 안내사항을 확인하신 후<br class="mobile-only">
+        결제하시면 강습신청이 완료됩니다.</p>
+		
+		<!-- 팀당 강습 요금 표 -->
+		<div class="clsr-fee-box" aria-label="팀당 강습 요금">
+		  <div class="clsr-fee-title">팀당 강습 요금</div>
+
+		  <div class="clsr-fee-table" role="table">
+			  <div class="clsr-fee-row clsr-fee-head" role="row">
+				<div class="clsr-fee-cell" role="columnheader">기준</div>
+				<div class="clsr-fee-cell" role="columnheader">시간</div>
+				<div class="clsr-fee-cell" role="columnheader">레벨1 비용</div>
+				<div class="clsr-fee-cell" role="columnheader">레벨2 비용</div>
+			  </div>
+
+			  <div class="clsr-fee-row" role="row">
+				<div class="clsr-fee-cell" role="cell">오전강습</div>
+				<div class="clsr-fee-cell" role="cell">09:00-12:00</div>
+				<div class="clsr-fee-cell clsr-fee-price" role="cell">170,000원</div>
+				<div class="clsr-fee-cell clsr-fee-price lv2" role="cell">220,000원</div>
+			  </div>
+
+			  <div class="clsr-fee-row" role="row">
+				<div class="clsr-fee-cell" role="cell">오후강습</div>
+				<div class="clsr-fee-cell" role="cell">13:00-16:00</div>
+				<div class="clsr-fee-cell clsr-fee-price" role="cell">170,000원</div>
+				<div class="clsr-fee-cell clsr-fee-price lv2" role="cell">220,000원</div>
+			  </div>
+
+			  <div class="clsr-fee-row" role="row">
+				<div class="clsr-fee-cell" role="cell">야간강습</div>
+				<div class="clsr-fee-cell" role="cell">18:00-21:00</div>
+				<div class="clsr-fee-cell clsr-fee-price" role="cell">170,000원</div>
+				<div class="clsr-fee-cell clsr-fee-price lv2" role="cell">220,000원</div>
+			  </div>
+			</div>
+
+ <p><br>
+		ㆍ강습은 최소 1명, 최대 5명까지 가능합니다<br>
+ㆍ다른 팀과 혼용하여 강습하지 않습니다
+</p>		 
+		</div>
+				
+
+		<!-- //팀당 강습 요금 표 -->
+
+
+		<p><strong>환불규정안내</strong><br>
+		이용일 기준 3일전 까지는 100%환불,<br class="mobile-only">2일~당일은 환불불가합니다<br>
+
+
+      </p>
+    </div>
+
+    <!-- ========== 필터 영역 ========== -->
+    <div class="clsr-filter-wrap">
+      <form id="clsrSearchForm" class="clsr-filter-form" onsubmit="alert('사본 화면에서는 신청이 전송되지 않습니다.'); return false;">
+        <div class="clsr-filter-grid">
+
+          <!-- 강습과목 -->
+          <div class="clsr-filter-item">
+            <span class="clsr-filter-label">강습종목</span>
+            <select name="subject" class="clsr-select">
+              <option value="">스키 / 스노우보드 선택</option>
+                              <option value="스키">스키</option>
+                              <option value="스노우보드">스노우보드</option>
+                          </select>
+          </div>
+
+          <!-- 강습날짜 -->
+          <div class="clsr-filter-item clsr-filter-item--date">
+            <span class="clsr-filter-label">강습일자</span>
+            <input type="text" name="date" id="lr_date" class="clsr-input" placeholder="강습일 선택">
+          </div>
+
+          <!-- 강습시간 -->
+          <div class="clsr-filter-item">
+            <span class="clsr-filter-label">강습시간</span>
+            <select name="time" class="clsr-select">
+              <option value="">오전 / 오후 / 야간 선택</option>
+                              <option value="오전">오전 09:00-12:00</option>
+                              <option value="오후">오후 13:00-16:00</option>
+                              <option value="야간">야간 18:00-21:00</option>
+                          </select>
+          </div>
+
+        </div>
+
+        <div class="clsr-filter-submit">
+          <button type="button" id="clsrBtnSearch" class="clsr-btn-primary">강사찾기</button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ========== 결과 / 신청 영역 ========== -->
+  <div class="clsr-result-wrap">
+    <div class="clsr-result-inner" id="clsrResultBox">
+      <p class="clsr-guide">
+        <strong>선택하신 항목에 맞는 강사현황입니다.</strong>
+        <span>강사님을 선택하시면 강습신청이 완료됩니다.<br>강사사진을 클릭하시면 강사상세정보를 확인할 수 있습니다</span>
+      </p>
+    </div>
+  </div>
+
+</section>
+
+<script>
+jQuery(function($){
+
+  var ajaxUrl = "https://sbski.co.kr/ipro/teacher_reserve.php";
+
+  var $resultWrap  = $('.clsr-result-wrap');
+  var $resultBox   = $('#clsrResultBox');
+  $resultWrap.hide();
+  $resultBox.empty();
+
+  var now = new Date();
+  var min = (now.getHours() >= 20) ? 2 : 1;
+
+  $("#lr_date").datepicker({
+    changeMonth: true,
+    changeYear: true,
+    dateFormat: "yy-mm-dd",
+    showButtonPanel: true,
+    yearRange: "c-99:c+99",
+    minDate: "+"+min+"d"
+  });
+
+  // ========= 강사찾기 버튼 클릭 =========
+  $('#clsrBtnSearch').on('click', function(){
+
+    var $form = $('#clsrSearchForm');
+
+    var params = {
+      mode   : 'search',
+      subject: $form.find('[name=subject]').val(),
+      date   : $form.find('[name=date]').val(),
+      time   : $form.find('[name=time]').val()
+    };
+
+    if (!params.subject) { alert('강습종목을 선택해 주세요.'); $form.find('[name=subject]').focus(); return; }
+    if (!params.date)    { alert('강습일자를 선택해 주세요.'); $form.find('[name=date]').focus(); return; }
+    if (!params.time)    { alert('강습시간을 선택해 주세요.'); $form.find('[name=time]').focus(); return; }
+
+    $('#clsrBtnSearch').prop('disabled', true).text('검색중...');
+
+    $.ajax({
+      url     : ajaxUrl,
+      type    : 'POST',
+      dataType: 'json',
+      data    : params
+    }).done(function(res){
+      if (!res || !res.ok) {
+        alert(res && res.error ? res.error : '검색 중 오류가 발생했습니다.');
+        return;
+      }
+
+      $resultWrap.show();
+      renderSearchResult(res);
+
+      $('html, body').animate({scrollTop: $('#clsrResultBox').offset().top - 80}, 300);
+
+    }).fail(function(){
+      alert('서버 통신 오류가 발생했습니다.');
+    }).always(function(){
+      $('#clsrBtnSearch').prop('disabled', false).text('강사찾기');
+    });
+  });
+
+  function buildNumOptions(max){
+    var s = '';
+    for (var i=0; i<=max; i++){
+      s += '<option value="'+i+'">'+i+'명</option>';
+    }
+    return s;
+  }
+  var opt0to10 = buildNumOptions(10);
+
+  // ========= 레벨별 강사 정보 (PHP에서 주입) =========
+  var teacherViewBase = "https://sbski.co.kr/ipro/teacher_view.php?it_id=";
+  var levelInfo = {"2":{"title":"LEVEL2, TEACHING2","desc":"기본 자세 교정과 실력 업그레이드를 원하는 분께 추천드립니다.<br>턴 완성도·밸런스·속도 컨트롤까지 한 단계 성장하고 싶은 분들께<br>(레벨2 강습은 최대 1:3까지만 가능합니다)","price":"220,000원 (1타임[3시간])","price_won":220000},"1":{"title":"LEVEL1, TEACHING1","desc":"스키가 처음이거나 기초부터 배우고 싶은 분께 추천드립니다.<br>장비 착용부터 기본 자세, 멈추기·회전까지 편안하게 차근차근","price":"170,000원 (1타임[3시간])","price_won":170000}};
+
+  // ✅ 레벨별 팀당 가격(원) - PHP에서 주입 (예: 170000)
+  //    (PHP에서 $price_lv1, $price_lv2가 세팅되어 있다는 전제)
+  var levelPrice = {
+    1: 170000,
+    2: 220000  };
+
+  // ✅ 강습인원 옵션 재구성
+  function rebuildPersonOptions(level){
+    var lv = parseInt(level, 10) || 1;
+    var maxCnt = (lv === 2) ? 3 : 5; // 레벨2 => 1:3까지만
+    var s = '<option value="">강습 인원을 선택해 주세요</option>';
+    for (var i=1; i<=maxCnt; i++){
+      s += '<option value="1:' + i + '">강사1명 : 강습생' + i + '명</option>';
+    }
+    $('#lr_person').html(s);
+  }
+
+  // ✅ 선택 강사 레벨/가격 hidden 세팅
+  function setSelectedTeacherMeta(level){
+    var lv = parseInt(level, 10) || 1;
+    var price = levelPrice[lv] ? parseInt(levelPrice[lv], 10) : 0;
+
+    $('#lr_level').val(lv);
+    $('#lr_price').val(price);
+  }
+
+  // ========= 검색 결과 렌더링 =========
+  function renderSearchResult(res) {
+    var $box = $('#clsrResultBox');
+
+    if (!res.teachers || !res.teachers.length) {
+      $box.html(
+        '<p class="clsr-guide"><strong>선택하신 조건에 맞는 강사가 없습니다.</strong><span>다른 날짜나 시간으로 다시 검색해 주세요.</span></p>'
+      );
+      return;
+    }
+
+    var filters = res.filters || {};
+    var subject = filters.subject || '';
+    var date    = filters.date    || '';
+    var time    = filters.time    || '';
+
+    var html = '';
+
+    html += '<div class="clsr-guide clsr-result-text">';
+    html += '<strong>선택하신 항목에 맞는 강사현황입니다.</strong><span>강사님을 선택하시면 강습신청이 완료됩니다.<br>강사사진을 클릭하시면 강사상세정보를 확인할 수 있습니다</span>';
+    html += '</div>';
+
+    html += '<form id="clsrReserveForm" class="clsr-reserve-form" onsubmit="alert('사본 화면에서는 신청이 전송되지 않습니다.'); return false;">';
+
+    // hidden 필터값
+    html += '<input type="hidden" name="subject" value="'+escapeHtml(subject)+'">';
+    html += '<input type="hidden" name="date"    value="'+escapeHtml(date)+'">';
+    html += '<input type="hidden" name="time"    value="'+escapeHtml(time)+'">';
+
+    // ✅ 예약 저장용 hidden (서버에서 lr_level/lr_price 저장)
+    html += '<input type="hidden" name="lr_level" id="lr_level" value="">';
+    html += '<input type="hidden" name="lr_price" id="lr_price" value="">';
+
+    // --- 레벨별 그룹핑 ---
+    var groups = {};
+    $.each(res.teachers, function(i, t){
+      var lv = parseInt(t.level, 10) || 1;   // ✅ 서버에서 teachers에 level 포함되어야 함
+      if (!groups[lv]) groups[lv] = [];
+      groups[lv].push(t);
+    });
+
+    var levels = Object.keys(groups).sort(function(a,b){ return b - a; });
+
+    $.each(levels, function(_, lv){
+      var info = levelInfo[lv] || {};
+      var priceTxt = (info.price ? info.price : (levelPrice[lv] ? (levelPrice[lv].toLocaleString()+'원 (팀당)') : ''));
+
+      html += '<section class="clsr-level-group">';
+      html += '  <div class="clsr-level-head">';
+      html += '    <h3 class="clsr-level-title">'+escapeHtml(info.title || ('LEVEL '+lv+' 강사'))+'</h3>';
+      html += '    <p class="clsr-level-desc">'+safeDesc(info.desc || '')+'</p>';
+      html += '    <p class="clsr-level-price">강습비용 : <strong>'+escapeHtml(priceTxt)+'</strong></p>';
+      html += '  </div>';
+
+      html += '  <div class="clsr-teacher-grid">';
+
+      $.each(groups[lv], function(i, t){
+
+        var tid = t.it_id;
+        var tname = t.name || '';
+        var tSubjects = t.subjects_str || '';
+
+        // ✅ 라디오에 data-level / data-price 넣기
+        var dLevel = parseInt(lv, 10) || 1;
+        var dPrice = levelPrice[dLevel] ? parseInt(levelPrice[dLevel], 10) : 0;
+
+        html += '<article class="clsr-teacher-card">';
+
+        html += '  <a class="clsr-teacher-photo-link" href="https://sbski.co.kr/'+teacherViewBase+encodeURIComponent(tid)+'" target="_blank" aria-label="'+escapeHtml(tname)+' 강사 상세보기">';
+        html += '    <div class="clsr-teacher-photo-wrap">';
+        if (t.photo_url) {
+          html += '      <img src="https://sbski.co.kr/'+escapeHtml(t.photo_url)+'" alt="'+escapeHtml(tname)+' 강사 사진" class="clsr-teacher-photo">';
+        } else {
+          html += '      <div class="clsr-teacher-photo clsr-teacher-photo--placeholder"><span>No Image</span></div>';
+        }
+        html += '    </div>';
+        html += '  </a>';
+
+        html += '  <div class="clsr-teacher-body">';
+        html += '    <label class="clsr-teacher-select">';
+        html += '      <input type="radio" name="it_id" value="'+tid+'" data-level="'+dLevel+'" data-price="'+dPrice+'">';
+        html += '      <p class="clsr-teacher-name">'+escapeHtml(tname)+'</p>';
+        html += '    </label>';
+
+        if (tSubjects) {
+          html += '    <p class="clsr-teacher-subject">'+escapeHtml(tSubjects)+'</p>';
+        }
+
+        html += '  </div>';
+        html += '</article>';
+      });
+
+      html += '  </div>';
+      html += '</section>';
+    });
+
+    // --- 예약자 정보 ---
+    html += '<div class="clsr-form-grid">';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">성함</span>';
+    html += '    <input type="text" name="lr_name" class="clsr-input" placeholder="예약자성함" required>';
+    html += '  </div>';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">연락처</span>';
+    html += '    <input type="tel" name="lr_tel" class="clsr-input" placeholder="휴대폰번호 입력" required>';
+    html += '  </div>';
+    html += '</div>';
+
+    // 스키샵 / 강습 인원
+    html += '<div class="clsr-form-grid">';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">스키샵</span>';
+    html += '    <select name="lr_shop" class="clsr-select" required>';
+    html += '      <option value="">스키샵 선택</option>';
+        html += '      <option value="1">국가대표스키샵</option>';
+        html += '      <option value="2">초이스스키샵</option>';
+        html += '      <option value="3">스카이스키샵</option>';
+        html += '      <option value="4">놀러와스키샵</option>';
+        html += '    </select>';
+    html += '  </div>';
+
+    // ✅ 여기 id="lr_person" 추가 (레벨에 따라 옵션 바꾸려고)
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">강습 인원</span>';
+    html += '    <select name="lr_person" id="lr_person" class="clsr-select" required>';
+    html += '      <option value="">강습 인원을 선택해 주세요</option>';
+    html += '      <option value="1:1">강사1명 : 강습생1명</option>';
+    html += '      <option value="1:2">강사1명 : 강습생2명</option>';
+    html += '      <option value="1:3">강사1명 : 강습생3명</option>';
+    html += '      <option value="1:4">강사1명 : 강습생4명</option>';
+    html += '      <option value="1:5">강사1명 : 강습생5명</option>';
+    html += '    </select>';
+    html += '  </div>';
+    html += '</div>';
+
+    // 리프트권 시간 선택 (FULL)
+    html += '<div class="clsr-form-item clsr-form-item--span2">';
+    html += '  <span class="clsr-form-label">리프트권선택</span>';
+    html += '  <select name="lr_lift_hours" class="clsr-select">';
+    html += '    <option value="">선택안함</option>';
+    html += '    <option value="3시간">3시간</option>';
+    html += '    <option value="4시간">4시간</option>';
+    html += '    <option value="6시간">6시간</option>';
+    html += '  </select>';
+    html += '</div>';
+
+    html += '<div class="clsr-form-grid">';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">리프트권(대인)</span>';
+    html += '    <select name="lr_lift_adult" class="clsr-select">'+ opt0to10 +'</select>';
+    html += '  </div>';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">리프트권(소인)</span>';
+    html += '    <select name="lr_lift_child" class="clsr-select">'+ opt0to10 +'</select>';
+    html += '  </div>';
+    html += '</div>';
+
+    html += '<div class="clsr-form-grid">';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">의류렌탈</span>';
+    html += '    <select name="lr_rent_wear" class="clsr-select">'+ opt0to10 +'</select>';
+    html += '  </div>';
+    html += '  <div class="clsr-form-item">';
+    html += '    <span class="clsr-form-label">장비렌탈</span>';
+    html += '    <select name="lr_rent_gear" class="clsr-select">'+ opt0to10 +'</select>';
+    html += '  </div>';
+    html += '</div>';
+
+    html += '<div class="clsr-form-item clsr-form-item--full">';
+    html += '  <span class="clsr-form-label">내용</span>';
+    html += '  <textarea name="memo" class="clsr-textarea" placeholder="추가문의내용이 있으시면 작성해주세요"></textarea>';
+    html += '</div>';
+
+    html += '<div class="clsr-privacy">';
+    html += '  <label><input type="checkbox" name="agree" value="1"> 개인정보 수집 및 이용에 동의합니다.</label>';
+    html += '</div>';
+
+    html += '<div class="clsr-submit-wrap">';
+    html += '  <button type="submit" id="clsrBtnReserve" class="clsr-btn-primary">신청하기</button>';
+    html += '</div>';
+
+    html += '</form>';
+
+    $box.html(html);
+
+    // ✅ 렌더 직후: 아직 선택된 강사가 없으니 기본은 레벨1 기준으로 인원 풀(1:5) 유지
+    //    (선택 시 change에서 바뀜)
+  }
+
+  // ✅ 강사 선택하면 레벨/가격 세팅 + 인원 옵션 제한
+  $(document).on('change', 'input[name="it_id"]', function(){
+    var lv = parseInt($(this).data('level'), 10) || 1;
+    setSelectedTeacherMeta(lv);
+    rebuildPersonOptions(lv);
+  });
+
+  // HTML escape
+  function escapeHtml(str) {
+    if (!str) return '';
+    return String(str)
+      .replace(/&/g, '&amp;')
+      .replace(/"/g, '&quot;')
+      .replace(/'/g, '&#039;')
+      .replace(/</g, '&lt;')
+      .replace(/>/g, '&gt;');
+  }
+  
+  // ✅ 태그 제거 (br 제외)
+	function stripTagsExceptBr(html) {
+	  if (!html) return '';
+	  // 1) br 형태 통일
+	  html = String(html).replace(/<\s*br\s*\/?\s*>/gi, '__BR__');
+
+	  // 2) 나머지 태그 제거
+	  html = html.replace(/<\/?[^>]+>/g, '');
+
+	  // 3) placeholder를 실제 <br>로 복구
+	  html = html.replace(/__BR__/g, '<br>');
+	  return html;
+	}
+
+	// ✅ desc는 br만 살리고 나머지는 텍스트로
+	function safeDesc(html) {
+	  // 태그 제거 후(br만 남김) 나머지 텍스트는 엔티티 처리
+	  // (stripTagsExceptBr 결과에는 <br>만 존재)
+	  var s = stripTagsExceptBr(html);
+
+	  // <br>을 잠깐 치환 후 escape
+	  s = s.replace(/<br>/g, '__BR__');
+	  s = escapeHtml(s);
+	  s = s.replace(/__BR__/g, '<br>');
+	  return s;
+	}
+
+
+  // ========= 예약폼 submit =========
+  $(document).on('submit', '#clsrReserveForm', function(e){
+    e.preventDefault();
+
+    var f = this;
+    var $f = $(f);
+
+    var $sel = $f.find('input[name=it_id]:checked');
+    if (!$sel.length) { alert('강사님을 선택해 주세요.'); return false; }
+
+    // ✅ 혹시 change 이벤트를 못 탔을 경우 대비해서 여기서도 한 번 세팅
+    var lv = parseInt($sel.data('level'), 10) || 1;
+    setSelectedTeacherMeta(lv);
+
+    if (!f.lr_name.value) { alert('성함을 입력해 주세요.'); f.lr_name.focus(); return false; }
+    if (!f.lr_tel.value)  { alert('연락처를 입력해 주세요.'); f.lr_tel.focus(); return false; }
+
+    if (!f.lr_shop || !f.lr_shop.value) { alert('스키샵을 선택해 주세요.'); f.lr_shop.focus(); return false; }
+    if (!f.lr_person || !f.lr_person.value) { alert('강습 인원을 선택해 주세요.'); f.lr_person.focus(); return false; }
+
+    // ✅ 레벨2인데 1:4/1:5 들어오면 프론트에서도 차단
+    if (lv === 2) {
+      var p = String(f.lr_person.value || '');
+      if (p === '1:4' || p === '1:5') {
+        alert('레벨2 강사는 최대 3명(1:3)까지만 가능합니다.');
+        f.lr_person.focus();
+        return false;
+      }
+    }
+
+    if (!f.agree || !f.agree.checked) { alert('개인정보 수집 및 이용에 동의해 주세요.'); f.agree.focus(); return false; }
+
+    var params = $f.serializeArray();
+    params.push({name: 'mode', value: 'reserve'});
+
+    $('#clsrBtnReserve').prop('disabled', true).text('전송중...');
+
+    $.ajax({
+      url     : ajaxUrl,
+      type    : 'POST',
+      dataType: 'json',
+      data    : params
+    }).done(function(res){
+      if (!res || !res.ok) {
+        alert(res && res.error ? res.error : '신청 중 오류가 발생했습니다.');
+        return;
+      }
+      alert(res.msg || '강습신청이 완료되었습니다.');
+      $('#clsrResultBox').html('<p class="clsr-guide">신청이 완료되었습니다. 감사합니다.</p>');
+    }).fail(function(){
+      alert('서버 통신 오류가 발생했습니다.');
+    }).always(function(){
+      $('#clsrBtnReserve').prop('disabled', false).text('신청하기');
+    });
+
+    return false;
+  });
+
+});
+</script>  </div>
+</section>
+
+
+
+<script src="theme/basic/js/main.js"></script>
+
+
+</div>
+<!-- } 콘텐츠 끝 -->
+
+<hr>
+
+<!-- PC 우측 고정 메뉴 -->
+<nav class="ipro-pc-quick" aria-label="강습 상담 및 신청" target="_blank" >
+    <a href="http://pf.kakao.com/_RxjHQn/chat" class="ipro-quick-btn ipro-quick-btn--kakao">
+        <i class="xi-kakaotalk" aria-hidden="true"></i>
+        <span>카톡상담</span>
+    </a>
+    <a href="#teacherReserve" class="ipro-quick-btn ipro-quick-btn--reserve">
+        <i class="xi-calendar-check" aria-hidden="true"></i>
+        <span>강습신청</span>
+    </a>
+</nav>
+
+<!-- 모바일 하단 고정 상담바 -->
+<div class="ipro-mobile-bottom-bar">
+  <a href="#teacherReserve" class="ipro-mb-btn ipro-mb-btn--reserve">
+    <i class="xi-calendar-check xi-fw" aria-hidden="true"></i>
+    <span>강습신청</span>
+  </a>
+
+  <a href="tel:01036001196" class="ipro-mb-btn ipro-mb-btn--call">
+    <i class="xi-call xi-fw" aria-hidden="true"></i>
+    <span>전화문의</span>
+  </a>
+
+  <a href="http://pf.kakao.com/_RxjHQn/chat" target="_blank" class="ipro-mb-btn ipro-mb-btn--kakao">
+    <i class="xi-kakaotalk" aria-hidden="true"></i>
+    <span>카톡상담</span>
+  </a>
+</div>
+
+
+<!-- 하단 시작 { -->
+<!-- FOOTER -->
+
+<footer id="ft">
+  <div class="ft-inner">
+    <p class="ft-info">
+     <a href="https://sbski.co.kr/adm/">관리자로그인</a>
+    </p>
+    <!--p class="ft-info">
+      무주스키강습 SB아카데미&nbsp;&nbsp;
+      전라북도 무주군 설천면 구천동로 1058&nbsp;&nbsp;
+      대표 이정아&nbsp;&nbsp;
+      사업자등록번호 249-09-02396<br>
+      통신판매업신고 제2022-전북무주-0053호&nbsp;&nbsp;
+      고객센터 010-3600-1196 (09:00~18:00)
+    </p-->
+	
+	<div class="ft-call">
+      <a href="tel:010-3600-1196" aria-label="전화걸기 010-3600-1196">
+        010-3600-1196
+      </a>
+    </div>
+  </div>
+</footer>
+
+
+
+
+<!-- } 하단 끝 -->
+
+
+<script>
+$(function(){
+	new WOW().init();
+});
+</script>
+
+
+
+</body>
+</html>
