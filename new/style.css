@@ -25,6 +25,9 @@ body { margin: 0; color: var(--ink); background: var(--white); font-family: "Not
 img { display: block; max-width: 100%; height: auto; }
 a { color: inherit; }
 h1, h2, h3, p, ol, ul, dl, dd { margin: 0; }
+/* 한국어 제목·문장이 한 단어만 다음 줄로 넘어가지 않도록 줄 길이를 고르게 나눈다. */
+h1, h2, h3, .section-head p, .hero-lead { text-wrap: balance; }
+p, dd, li { text-wrap: pretty; }
 ol, ul { padding: 0; list-style: none; }
 button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--blue); outline-offset: 2px; }
@@ -112,25 +115,28 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .reasons p { margin-top: 8px; color: var(--muted); font-size: 15px; }
 
 /* 강사 소개 */
-.level-block + .level-block { margin-top: 36px; }
-.level-head { margin-bottom: 14px; padding: 20px; border-radius: 16px; background: var(--ice); }
-.level-name { color: var(--teal); font-family: "Barlow", sans-serif; font-size: 13px; font-weight: 700; letter-spacing: .16em; }
-.level-price { margin-top: 2px; font-size: 15px; font-weight: 700; }
-.level-price strong { font-family: "Barlow", sans-serif; font-size: 30px; }
-.level-price span { margin-left: 6px; color: var(--muted); font-size: 13px; font-weight: 500; }
-.level-desc { margin-top: 6px; color: var(--muted); font-size: 14px; }
-.level-two .level-head { background: var(--deep); color: var(--white); }
-.level-two .level-name { color: #7fd3ea; }
-.level-two .level-price span, .level-two .level-desc { color: rgba(255,255,255,.75); }
-.teacher-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; }
-.teacher-photo { display: block; overflow: hidden; aspect-ratio: 3 / 4; border-radius: 12px; background: #e3ebf4; }
+/* 레벨 안내: 요금표처럼 위에 굵은 선, 두 레벨을 같은 모양으로 나란히. 강사 카드에는 사진 위에 레벨 표시만 단다. */
+.level-guide { display: grid; margin-bottom: 26px; border-top: 2px solid #111a22; }
+.level-guide > div { padding: 14px 2px; border-bottom: 1px solid var(--line); }
+.level-guide dt { display: flex; align-items: center; gap: 10px; font-size: 16px; font-weight: 800; }
+.level-guide dt small { color: var(--muted); font-size: 13px; font-weight: 500; }
+.level-guide dd { margin-top: 4px; color: var(--muted); font-size: 14px; text-wrap: balance; }
+.level-chip { display: inline-flex; align-items: center; height: 22px; padding: 0 9px; border: 1px solid #b9cde0; border-radius: 6px; background: var(--white); color: var(--deep); font-size: 12px; font-weight: 700; white-space: nowrap; }
+.level-chip.is-two { border-color: var(--deep); background: var(--deep); color: var(--white); }
+.teacher-grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 22px 12px; }
+.teacher-photo { position: relative; display: block; overflow: hidden; aspect-ratio: 3 / 4; border-radius: 12px; background: #e3ebf4; }
+.teacher-photo .level-chip { position: absolute; top: 8px; left: 8px; height: 20px; padding: 0 7px; font-size: 11px; }
 .teacher-photo img { width: 100%; height: 100%; object-fit: cover; object-position: 50% 22%; transition: transform .4s ease; }
 .teacher-photo:hover img { transform: scale(1.04); }
 .teacher-name { margin-top: 8px; font-size: 13px; }
 .teacher-name strong { font-size: 15.5px; font-weight: 800; }
 .teacher-meta { color: var(--muted); font-size: 12px; }
-.teacher-motto { margin-top: 4px; color: #2f5d7a; font-size: 12px; line-height: 1.45; }
+/* 강사 소개 문구는 따옴표 한 줄씩 끊지 않고 보여 준다(칸이 좁으면 끝을 줄임표로). */
+.teacher-motto { margin-top: 4px; color: #2f5d7a; font-size: 12.5px; line-height: 1.5; }
+.teacher-motto span { display: block; overflow: hidden; white-space: nowrap; text-overflow: ellipsis; }
 .teacher-extra { display: inline-block; margin-top: 6px; padding: 1px 7px; border-radius: 6px; background: #fff0eb; color: #c2371b; font-size: 11px; font-weight: 600; line-height: 1.5; }
+.teacher-hint { margin-top: 22px; color: var(--muted); font-size: 13.5px; text-align: center; }
+.teacher-hint + .section-cta { margin-top: 18px; }
 
 /* 요금·이용 순서 */
 .price-wrap { display: grid; gap: 18px; }
@@ -142,9 +148,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .price-table tbody th span { display: block; color: var(--muted); font-size: 12.5px; font-weight: 400; }
 .price-table td { color: var(--price); font-size: 17px; font-weight: 700; }
 .price-hook { display: grid; gap: 2px; padding: 22px; border-radius: 16px; background: var(--deep); color: var(--white); }
-.price-hook span { color: rgba(255,255,255,.78); font-size: 14px; }
-.price-hook strong { font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
-.price-hook small { color: rgba(255,255,255,.6); font-size: 12.5px; }
+.price-hook span { color: #8fdcf0; font-size: 13px; font-weight: 700; }
+.price-hook strong { font-size: 24px; font-weight: 800; line-height: 1.35; letter-spacing: -.02em; }
+.price-hook small { margin-top: 4px; color: rgba(255,255,255,.75); font-size: 14px; }
 .price-notes { display: grid; gap: 8px; margin-top: 16px; }
 .price-notes li { position: relative; padding-left: 14px; color: #3c4956; font-size: 14.5px; }
 .price-notes li::before { content: ""; position: absolute; left: 0; top: .72em; width: 5px; height: 5px; border-radius: 50%; background: var(--teal); }
@@ -247,7 +253,6 @@ button, input, select, textarea { font: inherit; color: inherit; }
 .summary-total { display: flex; align-items: baseline; justify-content: space-between; margin-top: 16px; padding-top: 14px; border-top: 1px solid rgba(255,255,255,.16); }
 .summary-total span { color: rgba(255,255,255,.78); font-size: 14px; }
 .summary-total output { font-family: "Barlow", sans-serif; font-size: 32px; font-weight: 700; }
-.summary-each { min-height: 1.4em; color: #8fdcf0; font-size: 13.5px; text-align: right; }
 .apply-summary .btn { margin-top: 14px; }
 .apply-summary .form-error { margin: 12px 0 0; color: #ffb9ad; }
 .summary-note { margin-top: 10px; color: rgba(255,255,255,.65); font-size: 12.5px; }
@@ -275,7 +280,9 @@ button, input, select, textarea { font: inherit; color: inherit; }
 
 @media (min-width: 600px) {
 	.hero-photos { display: grid; grid-template-columns: repeat(4, 1fr); overflow: visible; }
-	.teacher-grid { grid-template-columns: repeat(4, 1fr); }
+	.teacher-grid { grid-template-columns: repeat(3, 1fr); }
+	.level-guide { grid-template-columns: 1fr 1fr; }
+	.level-guide > div + div { padding-left: 24px; border-left: 1px solid var(--line); }
 	.gallery-grid { grid-template-columns: repeat(4, 1fr); }
 	.shop-grid { grid-template-columns: 1fr 1fr; }
 	.field-row { grid-template-columns: 1fr 1fr; }
@@ -320,23 +327,24 @@ button, input, select, textarea { font: inherit; color: inherit; }
 	.reason-no { font-size: 44px; }
 	.reasons h3 { font-size: 23px; }
 
-	.level-two { display: grid; grid-template-columns: 2fr 1fr; gap: 18px; align-items: stretch; }
-	.level-two .level-head { display: flex; flex-direction: column; justify-content: center; margin: 0; padding: 36px 40px; }
-	.level-two .teacher-grid { grid-template-columns: 1fr 1fr; gap: 18px; }
-	.level-one .level-head { display: grid; grid-template-columns: auto 1fr; align-items: center; gap: 4px 36px; padding: 24px 32px; }
-	.level-one .level-desc { grid-column: 2; grid-row: 1 / span 2; margin: 0; }
-	.level-one .teacher-grid { grid-template-columns: repeat(6, 1fr); gap: 26px 18px; }
-	.level-price strong { font-size: 38px; }
+	.level-guide { margin-bottom: 36px; }
+	.level-guide > div { padding: 20px 4px; }
+	.level-guide > div + div { padding-left: 32px; }
+	.level-guide dt { font-size: 19px; }
+	.level-guide dt small { font-size: 14px; }
+	.level-guide dd { font-size: 15px; }
+	.teacher-grid { grid-template-columns: repeat(5, 1fr); gap: 30px 18px; }
+	.teacher-photo .level-chip { top: 10px; left: 10px; height: 22px; font-size: 12px; }
 	.teacher-name { font-size: 14px; }
 	.teacher-name strong { font-size: 17px; }
-	.teacher-meta, .teacher-motto { font-size: 13px; }
+	.teacher-meta { font-size: 13px; }
 
 	.price-wrap { grid-template-columns: 1.5fr 1fr; gap: 48px; align-items: start; }
 	.price-table th, .price-table td { padding: 22px 12px; }
 	.price-table tbody th { font-size: 17px; padding-left: 4px; }
 	.price-table td { font-size: 24px; }
 	.price-hook { padding: 30px 32px; }
-	.price-hook strong { font-size: 38px; }
+	.price-hook strong { font-size: 28px; }
 	.steps-head { margin-top: 110px; }
 	.steps { grid-template-columns: repeat(4, 1fr); gap: 0; border-top: 2px solid #111a22; }
 	.steps li { display: block; padding: 30px 26px 10px; border: 0; border-left: 1px solid var(--line); border-radius: 0; }
@@ -381,6 +389,7 @@ button, input, select, textarea { font: inherit; color: inherit; }
 }
 
 @media (min-width: 1200px) {
+	.teacher-grid { grid-template-columns: repeat(7, 1fr); gap: 30px 16px; }
 	.quick-float { position: fixed; right: 22px; top: 50%; z-index: 35; display: grid; gap: 10px; transform: translateY(-50%); }
 	.quick-float a { display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; width: 78px; height: 78px; border-radius: 50%; font-size: 12.5px; font-weight: 700; text-decoration: none; box-shadow: 0 10px 24px rgba(7,40,60,.2); }
 	.quick-float svg { width: 24px; height: 24px; }

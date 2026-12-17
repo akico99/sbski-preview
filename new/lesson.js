@@ -7,8 +7,8 @@
 (function () {
     // 강사 레벨별 팀당 강습료와 최대 인원(기존 사이트 기준: 레벨2는 1:3까지)
     var LEVELS = {
-        2: { title: 'LEVEL2 · TEACHING2 강사', price: 220000, maxPeople: 3 },
-        1: { title: 'LEVEL1 · TEACHING1 강사', price: 170000, maxPeople: 5 }
+        2: { title: '레벨2 강사', price: 220000, maxPeople: 3 },
+        1: { title: '레벨1 강사', price: 170000, maxPeople: 5 }
     };
     var TIMES = { '오전': '오전 09:00–12:00', '오후': '오후 13:00–16:00', '야간': '야간 18:00–21:00' };
     var WEEKDAY_NAMES = ['일', '월', '화', '수', '목', '금', '토'];
@@ -27,7 +27,6 @@
     var summaryTeacher = document.getElementById('summary-teacher');
     var summaryList = document.getElementById('summary-list');
     var summaryTotal = document.getElementById('summary-total');
-    var summaryEach = document.getElementById('summary-each');
     var search = null;          // 마지막으로 찾은 조건 { subject, date, time }
     var teacher = null;         // 고른 강사
     var teachersById = {};
@@ -180,11 +179,10 @@
     function updateSummary() {
         var level = LEVELS[teacher.level];
         var people = Number(applyFields.lr_person.value.split(':')[1]) || 0;
-        var each = level.price / people;
         summaryTeacher.innerHTML = '<img alt="" width="48" height="60"><div><strong></strong><span></span></div>';
         summaryTeacher.querySelector('img').src = teacher.photo;
         summaryTeacher.querySelector('strong').textContent = teacher.name + ' 강사';
-        summaryTeacher.querySelector('span').textContent = 'LEVEL' + teacher.level + ' · 경력 ' + teacher.years;
+        summaryTeacher.querySelector('span').textContent = '레벨' + teacher.level + ' · 경력 ' + teacher.years;
         fillList(summaryList, [
             ['종목', search.subject],
             ['날짜', formatDate(search.date)],
@@ -192,7 +190,6 @@
             ['인원', people ? '강사 1명 : 강습생 ' + people + '명' : '선택 전']
         ]);
         summaryTotal.textContent = won(level.price);
-        summaryEach.textContent = people > 1 ? '1인당 ' + (Number.isInteger(each) ? '' : '약 ') + won(Math.round(each)) : '';
 
         applyFields.subject.value = search.subject;
         applyFields.date.value = search.date;
@@ -242,7 +239,7 @@
         var liftHours = applyFields.lr_lift_hours.value;
         var rentalCount = Number(applyFields.lr_rent_gear.value) + Number(applyFields.lr_rent_wear.value);
         fillList(document.getElementById('apply-result'), [
-            ['강사', teacher.name + ' 강사 (LEVEL' + teacher.level + ')'],
+            ['강사', teacher.name + ' 강사 (레벨' + teacher.level + ')'],
             ['강습', search.subject + ' · ' + formatDate(search.date) + ' ' + TIMES[search.time]],
             ['인원', applyFields.lr_person.selectedOptions[0].textContent],
             ['강습료', won(LEVELS[teacher.level].price)],
